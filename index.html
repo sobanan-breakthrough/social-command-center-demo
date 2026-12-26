@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Social command center demo</title>
+<meta name="description" content="A demo social media dashboard with a content calendar, weekly analytics and a content bank. All data is made up.">
+<meta property="og:title" content="Social command center demo">
+<meta property="og:description" content="Try a social media dashboard with made-up data.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600&display=swap">
+<link rel="stylesheet" href="styles.css"></head><body>
+<div id="app">
+<aside>
+ <div class="acct"><span class="logo" id="logo">E</span><select id="account" aria-label="Account"><option value="all">All accounts</option><option value="se">Example Studio</option><option value="ai">Example AI</option></select><svg class="i" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></div>
+ <nav id="nav" aria-label="Pages"></nav>
+ <button class="up" id="upnext" hidden></button>
+</aside>
+<main>
+ <div class="top">
+  <div class="find"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="search" type="search" placeholder="Search" aria-label="Search your content" autocomplete="off"><div class="hits" id="hits" hidden></div></div>
+  <span class="sp"></span>
+  <button class="btn" id="sync" data-act="sync"></button>
+ </div>
+ <div class="note"><p><b>This is a demo with made-up data.</b> Try anything. Changes stay in your own browser.</p></div>
+ <div id="banner"></div>
+ <div id="view"></div>
+</main></div>
+<dialog id="dlg"></dialog><div class="toast" id="toast" role="status" hidden></div>
+<script src="data.js"></script><script src="demo.js"></script><script src="app.js"></script>
+</body></html>
